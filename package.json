@@ -1,7 +1,7 @@
 {
   "name": "stream-diffs",
   "type": "module",
-  "version": "0.0.6",
+  "version": "0.0.7",
   "description": "Stream-native syntax highlighting and review-ready diffs for AI output. No Monaco, no workers, with opt-in inline editing. Powered by @pierre/diffs and Shiki.",
   "keywords": [
     "streaming",
