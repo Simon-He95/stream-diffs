@@ -89,7 +89,7 @@
     "commit-msg": "pnpm exec commitlint --edit \"$1\""
   },
   "dependencies": {
-    "@pierre/diffs": "^1.7.2"
+    "@pierre/diffs": "^1.7.3"
   },
   "peerDependencies": {
     "vue": "^3.3.0"
